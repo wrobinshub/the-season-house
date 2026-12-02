@@ -1,0 +1,15 @@
+@font-face{font-family:"Amatic SC";src:url("AmaticSC-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--paper:#192e1c;--ink:#fff9ec;--muted:#d0dac8;--accent:#f1d49c;--line:#ffffff38;--serif:"Amatic SC",Georgia,serif}
+body{background:var(--paper);color:var(--ink)}.site-header{background:#192e1c}.masthead{justify-content:flex-end;gap:clamp(1.5rem,6vw,4rem)}.brand{display:block;width:clamp(10rem,30vw,16rem);flex:0 1 auto}.brand img{width:100%;height:auto;display:block}nav{font:700 1.6rem/1 var(--serif)}h1,h2,h3{font-weight:700;letter-spacing:0}h1{font-size:clamp(3.8rem,8vw,7rem)}h2{font-size:clamp(2.6rem,5vw,4.5rem)}h3{font-size:2rem}.site-footer{background:#142518}.outline:hover{background:#3d503b}.skip{background:#152a1e}.section-heading{display:flex;align-items:baseline;gap:1.5rem;flex-wrap:wrap}.section-heading h2{margin-bottom:.4em}.product img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:.25rem;background:#d0d0ce}.product h3{margin:.5rem 0 .15rem;font:650 1rem/1.3 system-ui,sans-serif}.product p{color:var(--muted);margin:0}@media(max-width:520px){.masthead{justify-content:center;gap:.65rem 1rem}.brand{order:-1}.brand img{min-width:8rem}nav{font-size:1.4rem}}.product img{filter:sepia(.21) saturate(.92) contrast(1.035);border:1px solid #ffffff24}.product p{color:#e1d7bc}
+.product-photo img{filter:none}
+
+/* Shared paragraph typography for the three site pages. */
+#main p {
+  font-size: 12px;
+  text-align: left;
+}
+.hero-inner > p,
+.page-intro > p,
+.catalog > p:first-of-type {
+  margin-inline: auto;
+}

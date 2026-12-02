@@ -1,0 +1,48 @@
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,7vw,7rem);align-items:center}.season-card{background:#243e30;color:#fff4db;margin:0;text-align:center;padding:1.4rem 1.4rem 2rem}.season-card h2{margin-bottom:.35em}.season-card .outline:hover{background:#3b5544}#season-symbol{display:grid;place-items:center;height:10rem;font-size:6rem;color:#f1cb90}.story-copy p{max-width:55ch}@media(max-width:700px){.story{grid-template-columns:1fr}}
+.page-intro { text-align: center; padding-block: clamp(2.75rem, 7vw, 5rem) 2rem; }
+.page-intro .eyebrow { margin-bottom: .6rem; }
+.page-intro h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
+.page-intro h1 br { display: none; }
+.page-intro h1 em { margin-left: .15em; font-style: normal; }
+.page-intro > p:last-child { max-width: 60ch; margin: 1rem auto 0; line-height: 1.65; }
+.story { max-width: 52rem; gap: 2.5rem; }
+.founder-card { grid-column: 1 / -1; justify-self: center; width: min(100%, 26rem); padding: clamp(1rem, 4vw, 1.75rem); border: 1px solid #b7bca2; border-radius: .4rem; background: #243824; }
+.founder-photo { display: block; width: min(100%, 322px); height: auto; margin-inline: auto; border-radius: .2rem; }
+.founder-copy { margin-top: 1.5rem; }
+.story h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: .45em; }
+.founder-copy p, .story-copy p { margin-bottom: 0; line-height: 1.75; }
+.story-copy { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.season-card { border-radius: .4rem; background: #243824; }
+#season-symbol { height: 6rem; font-size: 4rem; }
+.passion { margin-block: 4rem; }
+.passion > h2 { text-align: center; }
+.passion-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.5rem, 4vw, 4rem); }
+.passion-points article { padding-top: 1rem; border-top: 1px solid var(--line); }
+.founder-copy strong { display: block; margin-bottom: .65rem; }
+@media (max-width: 700px) { .passion-points { grid-template-columns: 1fr; } }
+
+main p,
+.page-intro > p:last-child {
+  font-size: 12px;
+  text-align: left;
+}
+
+.founder-card {
+  width: min(100%, 36rem);
+  padding: clamp(1.2rem, 4vw, 2.5rem);
+  background: #fff;
+  color: #111;
+}
+.founder-portrait { position: relative; }
+.founder-portrait .founder-photo { width: 100%; }
+.founder-portrait #founder-name {
+  position: absolute;
+  bottom: .75rem;
+  left: .75rem;
+  margin: 0;
+  padding: .2rem .5rem;
+  border-radius: .15rem;
+  background: #fff;
+  color: #111;
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+}
